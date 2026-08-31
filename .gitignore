@@ -1,0 +1,19 @@
+# Byte-compiled / python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment and Local Config
+.env
+.env.local
+
+# Data Cache & Disk Logs
+data_cache/
+*.csv
+*.log
+
+# IDE & OS Files
+.vscode/
+.idea/
+*.swp
+.DS_Store
